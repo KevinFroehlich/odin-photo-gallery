@@ -1,0 +1,9 @@
+<h1>Enter Collection ID:</h1>
+<%= form_with url: static_pages_path, method: :get do |form| %>
+    <%= form.label :id,"Enter Pexels Collection ID:" %>
+    <%= form.text_field :id %>
+    <%= form.submit "Search" %>
+<% end %>
+<% @photos.each do |photo| %>
+ <%= image_tag photo["src"]["medium"] %>
+ <% end %>
